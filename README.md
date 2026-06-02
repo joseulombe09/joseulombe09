@@ -26,12 +26,6 @@
 
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=tokyonight)
 
-## 🌐 Contato
-
-- GitHub: https://github.com/SEU_USUARIO
-- LinkedIn: Seu LinkedIn
-- Email: seuemail@exemplo.com
-
 ---
 
 ⭐ Sempre aberto a colaborar em projetos e aprender novas tecnologias.
